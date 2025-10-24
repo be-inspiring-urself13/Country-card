@@ -1,10 +1,8 @@
-import { useState } from 'react'
 import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
 import CountryList from './pages/CountryList'
 import CountryDetails from './pages/CountryDetails'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <Router>

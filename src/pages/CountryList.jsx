@@ -20,11 +20,15 @@ function CountryList() {
     }, []);
 
    
+  if(isLoad){
+        return <Loading />
+    }
+
 
     return (
         <div className="p-2 m-2">
             <h1 className="text-3xl font-bold mb-4 text-center">Countries</h1>
-            <div className="card-container grid grid-cols-4 gap-4">
+            <div className="card-container grid  gap-4 lg:grid-cols-4 grid-cols-3 mt-2 text-center">
                 {countryData.map((country) => {
                     return (
                         <Link to={`/country/${country.name.common}`} className="card p-4 border rounded-lg shadow-md ">
